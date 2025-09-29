@@ -1,0 +1,22 @@
+GET http://localhost:3000/tareas
+### crear una nueva tarea
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+    "descripcion": "Nuevas tareas"
+}
+
+### actulizar una tarea
+PUT http://localhost:3000/tareas/7
+Content-Type: application/json
+
+{
+    "completado": true
+}
+
+### filtrar estado de tareas
+GET http://localhost:3000/tareas?completado=true
+
+### eliminar tareas
+DELETE http://localhost:3000/tareas/10
