@@ -1,0 +1,29 @@
+GET http://localhost:3000/rectangulos
+
+###
+POST http://localhost:3000/rectangulos
+Content-Type: application/json
+
+{
+    "lado1": 6, 
+    "lado2": 2
+}
+
+###
+GET http://localhost:3000/rectangulos/1
+Content-Type: application/json
+
+###
+PUT http://localhost:3000/rectangulos/1
+Content-Type: application/json
+
+{
+    "lado1": 3, 
+    "lado2": 4
+}
+
+###
+DELETE http://localhost:3000/rectangulos/9
+
+
+
